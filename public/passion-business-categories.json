@@ -1,0 +1,80 @@
+{
+    "categories": [
+        {
+            "id": "chartered-accountant",
+            "title": "Chartered Accountant (CA)",
+            "description": "Master financial accounting, auditing, and taxation to become a certified CA professional.",
+            "icon": "📊",
+            "tags": [
+                "CA Foundation",
+                "CA Inter",
+                "CA Final",
+                "Articleship"
+            ],
+            "color": "#6366f1",
+            "examCount": 45,
+            "dataFile": "chartered-accountant.json"
+        },
+        {
+            "id": "company-secretary",
+            "title": "Company Secretary (CS)",
+            "description": "Learn corporate governance, compliance, and legal frameworks to become a CS professional.",
+            "icon": "📜",
+            "tags": [
+                "CS Foundation",
+                "CS Executive",
+                "CS Professional",
+                "Corporate Law"
+            ],
+            "color": "#8b5cf6",
+            "examCount": 35,
+            "dataFile": "company-secretary.json"
+        },
+        {
+            "id": "mba",
+            "title": "Management Consultant (MBA)",
+            "description": "Develop business acumen, leadership skills, and strategic thinking for top B-schools.",
+            "icon": "💼",
+            "tags": [
+                "CAT",
+                "XAT",
+                "GMAT",
+                "IIM",
+                "Case Studies"
+            ],
+            "color": "#10b981",
+            "examCount": 60,
+            "dataFile": "mba.json"
+        },
+        {
+            "id": "investment-banker",
+            "title": "Investment Banker",
+            "description": "Master financial modeling, valuation, and deal-making for high-stakes finance careers.",
+            "icon": "📈",
+            "tags": [
+                "CFA",
+                "Financial Modeling",
+                "M&A",
+                "Equity Research"
+            ],
+            "color": "#f59e0b",
+            "examCount": 30,
+            "dataFile": "investment-banker.json"
+        },
+        {
+            "id": "cost-accountant",
+            "title": "Cost & Management Accountant (CMA)",
+            "description": "Specialize in cost accounting, management accounting, and financial strategy.",
+            "icon": "🧮",
+            "tags": [
+                "CMA Foundation",
+                "CMA Inter",
+                "CMA Final",
+                "Cost Analysis"
+            ],
+            "color": "#ef4444",
+            "examCount": 25,
+            "dataFile": "cost-accountant.json"
+        }
+    ]
+}

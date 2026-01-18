@@ -1,0 +1,79 @@
+{
+    "categories": [
+        {
+            "id": "ms-abroad",
+            "title": "MS Scholar (Masters Abroad)",
+            "description": "Prepare for graduate studies abroad with entrance exams, applications, and visa guidance.",
+            "icon": "🎓",
+            "tags": [
+                "GRE",
+                "TOEFL",
+                "IELTS",
+                "SOP Writing"
+            ],
+            "color": "#6366f1",
+            "examCount": 55,
+            "dataFile": "ms-abroad.json"
+        },
+        {
+            "id": "mba-abroad",
+            "title": "MBA Abroad",
+            "description": "Target top global business schools with GMAT prep, essays, and interview preparation.",
+            "icon": "💼",
+            "tags": [
+                "GMAT",
+                "Top B-Schools",
+                "Essays",
+                "Scholarships"
+            ],
+            "color": "#10b981",
+            "examCount": 40,
+            "dataFile": "mba-abroad.json"
+        },
+        {
+            "id": "study-abroad",
+            "title": "Undergraduate Abroad",
+            "description": "Navigate international undergraduate admissions with SAT prep and college applications.",
+            "icon": "🌍",
+            "tags": [
+                "SAT",
+                "ACT",
+                "College Essays",
+                "Ivy League"
+            ],
+            "color": "#8b5cf6",
+            "examCount": 35,
+            "dataFile": "study-abroad.json"
+        },
+        {
+            "id": "phd-abroad",
+            "title": "PhD / Research Abroad",
+            "description": "Pursue doctoral studies and research opportunities at global universities.",
+            "icon": "🔬",
+            "tags": [
+                "Research Proposal",
+                "Funding",
+                "Publications",
+                "Post-Doc"
+            ],
+            "color": "#f59e0b",
+            "examCount": 25,
+            "dataFile": "phd-abroad.json"
+        },
+        {
+            "id": "work-abroad",
+            "title": "Global Professional",
+            "description": "Build an international career with work visas, certifications, and global networking.",
+            "icon": "✈️",
+            "tags": [
+                "H1B",
+                "Work Visa",
+                "Global Certifications",
+                "Remote Work"
+            ],
+            "color": "#ef4444",
+            "examCount": 30,
+            "dataFile": "work-abroad.json"
+        }
+    ]
+}

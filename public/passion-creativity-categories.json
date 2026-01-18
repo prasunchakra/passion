@@ -1,0 +1,79 @@
+{
+    "categories": [
+        {
+            "id": "fashion-designer",
+            "title": "Fashion Designer",
+            "description": "Master fashion illustration, textile science, and garment construction for the fashion industry.",
+            "icon": "👗",
+            "tags": [
+                "NIFT",
+                "NID",
+                "Fashion Illustration",
+                "Textile Design"
+            ],
+            "color": "#ec4899",
+            "examCount": 40,
+            "dataFile": "fashion-designer.json"
+        },
+        {
+            "id": "ui-ux-designer",
+            "title": "UI/UX Designer",
+            "description": "Create intuitive digital experiences through user research, wireframing, and visual design.",
+            "icon": "🎨",
+            "tags": [
+                "Figma",
+                "User Research",
+                "Prototyping",
+                "Design Systems"
+            ],
+            "color": "#6366f1",
+            "examCount": 35,
+            "dataFile": "ui-ux-designer.json"
+        },
+        {
+            "id": "architect",
+            "title": "Architect",
+            "description": "Design buildings and spaces that blend aesthetics with functionality and sustainability.",
+            "icon": "🏛️",
+            "tags": [
+                "NATA",
+                "JEE Paper 2",
+                "AutoCAD",
+                "3D Modeling"
+            ],
+            "color": "#10b981",
+            "examCount": 30,
+            "dataFile": "architect.json"
+        },
+        {
+            "id": "animator",
+            "title": "Animator / VFX Artist",
+            "description": "Bring characters and stories to life through 2D/3D animation and visual effects.",
+            "icon": "🎬",
+            "tags": [
+                "Maya",
+                "Blender",
+                "After Effects",
+                "Motion Graphics"
+            ],
+            "color": "#f59e0b",
+            "examCount": 25,
+            "dataFile": "animator.json"
+        },
+        {
+            "id": "graphic-designer",
+            "title": "Graphic Designer",
+            "description": "Create visual content for branding, marketing, and digital media.",
+            "icon": "🖌️",
+            "tags": [
+                "Adobe Suite",
+                "Branding",
+                "Typography",
+                "Print Design"
+            ],
+            "color": "#8b5cf6",
+            "examCount": 30,
+            "dataFile": "graphic-designer.json"
+        }
+    ]
+}

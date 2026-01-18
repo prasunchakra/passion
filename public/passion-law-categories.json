@@ -1,0 +1,64 @@
+{
+    "categories": [
+        {
+            "id": "lawyer",
+            "title": "Lawyer / Advocate",
+            "description": "Master legal principles, courtroom advocacy, and case preparation to represent clients.",
+            "icon": "⚖️",
+            "tags": [
+                "CLAT",
+                "AILET",
+                "Bar Council",
+                "Litigation"
+            ],
+            "color": "#6366f1",
+            "examCount": 50,
+            "dataFile": "lawyer.json"
+        },
+        {
+            "id": "judge",
+            "title": "Judge / Judicial Services",
+            "description": "Prepare for judicial services examinations to become a judge in various courts.",
+            "icon": "🎖️",
+            "tags": [
+                "PCS-J",
+                "Civil Judge",
+                "Higher Judiciary",
+                "Constitutional Law"
+            ],
+            "color": "#8b5cf6",
+            "examCount": 35,
+            "dataFile": "judge.json"
+        },
+        {
+            "id": "corporate-legal",
+            "title": "Corporate Legal Advisor",
+            "description": "Specialize in corporate law, contracts, and business advisory for companies.",
+            "icon": "🏢",
+            "tags": [
+                "M&A Law",
+                "Contract Law",
+                "IPR",
+                "Compliance"
+            ],
+            "color": "#10b981",
+            "examCount": 30,
+            "dataFile": "corporate-legal.json"
+        },
+        {
+            "id": "legal-researcher",
+            "title": "Legal Researcher / Academic",
+            "description": "Deep dive into legal scholarship, policy analysis, and academic writing.",
+            "icon": "📚",
+            "tags": [
+                "PhD Law",
+                "Legal Writing",
+                "Policy Research",
+                "Think Tanks"
+            ],
+            "color": "#f59e0b",
+            "examCount": 20,
+            "dataFile": "legal-researcher.json"
+        }
+    ]
+}

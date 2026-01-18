@@ -1,0 +1,52 @@
+{
+    "categories": [
+        {
+            "id": "govt-job",
+            "title": "Government Jobs",
+            "description": "Prepare for central and state government competitive exams including UPSC, SSC, Banking, Railways, and more.",
+            "icon": "🏛️",
+            "tags": [
+                "UPSC",
+                "SSC",
+                "Banking",
+                "Railways",
+                "State PSC"
+            ],
+            "color": "#6366f1",
+            "examCount": 150,
+            "dataFile": "govt-job.json"
+        },
+        {
+            "id": "ug-pg-entrance",
+            "title": "UG & PG Entrance",
+            "description": "Master entrance exams for undergraduate and postgraduate programs across engineering, medical, management, and law.",
+            "icon": "🎓",
+            "tags": [
+                "JEE",
+                "NEET",
+                "CAT",
+                "GATE",
+                "CLAT"
+            ],
+            "color": "#10b981",
+            "examCount": 85,
+            "dataFile": "ug-pg-entrance.json"
+        },
+        {
+            "id": "olympiads",
+            "title": "Olympiads",
+            "description": "Challenge yourself with national and international olympiad competitions in science, mathematics, and computing.",
+            "icon": "🏆",
+            "tags": [
+                "IMO",
+                "NSO",
+                "IPhO",
+                "IOI",
+                "NTSE"
+            ],
+            "color": "#f59e0b",
+            "examCount": 45,
+            "dataFile": "olympiads.json"
+        }
+    ]
+}

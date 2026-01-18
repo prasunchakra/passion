@@ -1,0 +1,79 @@
+{
+    "categories": [
+        {
+            "id": "software-engineer",
+            "title": "Software Engineer",
+            "description": "Master programming, system design, and software development to build impactful applications.",
+            "icon": "💻",
+            "tags": [
+                "DSA",
+                "System Design",
+                "Full Stack",
+                "FAANG Prep"
+            ],
+            "color": "#6366f1",
+            "examCount": 80,
+            "dataFile": "software-engineer.json"
+        },
+        {
+            "id": "data-scientist",
+            "title": "Data Scientist",
+            "description": "Learn machine learning, statistics, and AI to extract insights from data.",
+            "icon": "🤖",
+            "tags": [
+                "Machine Learning",
+                "Python",
+                "Statistics",
+                "Deep Learning"
+            ],
+            "color": "#10b981",
+            "examCount": 55,
+            "dataFile": "data-scientist.json"
+        },
+        {
+            "id": "ethical-hacker",
+            "title": "Ethical Hacker / Cybersecurity",
+            "description": "Master penetration testing, network security, and ethical hacking techniques.",
+            "icon": "🛡️",
+            "tags": [
+                "CEH",
+                "OSCP",
+                "Network Security",
+                "Bug Bounty"
+            ],
+            "color": "#ef4444",
+            "examCount": 40,
+            "dataFile": "ethical-hacker.json"
+        },
+        {
+            "id": "devops-engineer",
+            "title": "DevOps Engineer",
+            "description": "Learn CI/CD, cloud infrastructure, and automation to streamline development workflows.",
+            "icon": "⚙️",
+            "tags": [
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "CI/CD"
+            ],
+            "color": "#f59e0b",
+            "examCount": 35,
+            "dataFile": "devops-engineer.json"
+        },
+        {
+            "id": "blockchain-developer",
+            "title": "Blockchain Developer",
+            "description": "Build decentralized applications and smart contracts on blockchain platforms.",
+            "icon": "⛓️",
+            "tags": [
+                "Solidity",
+                "Web3",
+                "Smart Contracts",
+                "DeFi"
+            ],
+            "color": "#8b5cf6",
+            "examCount": 25,
+            "dataFile": "blockchain-developer.json"
+        }
+    ]
+}

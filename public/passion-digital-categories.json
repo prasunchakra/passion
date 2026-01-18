@@ -1,0 +1,79 @@
+{
+    "categories": [
+        {
+            "id": "digital-marketer",
+            "title": "Digital Marketer",
+            "description": "Master online marketing strategies including paid ads, analytics, and growth hacking.",
+            "icon": "📱",
+            "tags": [
+                "Google Ads",
+                "Meta Ads",
+                "Analytics",
+                "Growth Hacking"
+            ],
+            "color": "#6366f1",
+            "examCount": 45,
+            "dataFile": "digital-marketer.json"
+        },
+        {
+            "id": "seo-specialist",
+            "title": "SEO Specialist",
+            "description": "Optimize websites for search engines with technical SEO, content strategy, and link building.",
+            "icon": "🔍",
+            "tags": [
+                "On-Page SEO",
+                "Technical SEO",
+                "Content Strategy",
+                "Link Building"
+            ],
+            "color": "#10b981",
+            "examCount": 35,
+            "dataFile": "seo-specialist.json"
+        },
+        {
+            "id": "video-editor",
+            "title": "Video Editor / YouTuber",
+            "description": "Create engaging video content with professional editing, storytelling, and production skills.",
+            "icon": "🎥",
+            "tags": [
+                "Premiere Pro",
+                "DaVinci Resolve",
+                "YouTube Strategy",
+                "Thumbnails"
+            ],
+            "color": "#ef4444",
+            "examCount": 40,
+            "dataFile": "video-editor.json"
+        },
+        {
+            "id": "copywriter",
+            "title": "Copywriter / Content Writer",
+            "description": "Craft compelling copy that converts, tells stories, and builds brand voice.",
+            "icon": "✍️",
+            "tags": [
+                "Copywriting",
+                "Blog Writing",
+                "Email Marketing",
+                "Brand Voice"
+            ],
+            "color": "#8b5cf6",
+            "examCount": 30,
+            "dataFile": "copywriter.json"
+        },
+        {
+            "id": "social-media-manager",
+            "title": "Social Media Manager",
+            "description": "Build and manage social media presence with content planning and community engagement.",
+            "icon": "📲",
+            "tags": [
+                "Instagram",
+                "LinkedIn",
+                "Community Building",
+                "Content Calendar"
+            ],
+            "color": "#f59e0b",
+            "examCount": 25,
+            "dataFile": "social-media-manager.json"
+        }
+    ]
+}
